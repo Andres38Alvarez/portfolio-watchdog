@@ -5,10 +5,9 @@
     "issueNumber": null
   },
   "Zettelkasten Explorer": {
-    "status": "down",
-    "lastChange": "2026-12-18T20:40:52.894Z",
-    "issueNumber": 8,
-    "lastCause": "AI diagnosis unavailable (OpenRouter request failed or returned an unexpected shape)."
+    "status": "up",
+    "lastChange": "2026-12-19T00:01:36.414Z",
+    "issueNumber": null
   },
   "Nexarte — Art Opportunities": {
     "status": "up",
